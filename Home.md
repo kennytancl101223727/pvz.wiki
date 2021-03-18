@@ -8,12 +8,16 @@
 |[[/images/profile/Tao_photo.jpg \| height = 200px]] | LOH NGIK TAO  | 19 |
 
 ## Overview of Plant vs Zombies
-Plants vs. Zombies (also known as PvZ) is a tower defence video game created and originally published by a company named PopCap Games. 
+Plants vs. Zombies (also known as PvZ) is a tower defense video game created and originally published by a compnay named PopCap Games. 
 
 The game involves homeowners who use a variety of different plants to prevent waves of zombies from entering their houses and "eating their brains". 
-The main elements of the video game covers homeowners who plant various type of plants to defend themselves from the strike of zombies. The zombies are trying to invade the homeowners' houses and `eat their brains`.
+The main elements of the video game covers homeowners who plant various type of plants to defend himself from the strike of zombies. The zombies are trying to invade the homeowners' houses and `eat their brains`.
 
-The video game can be supported on different platforms including **Microsoft Windows**, **macOS** and **Stream**.
+The video game can be supported in different platforms including **Microsoft Windows**, **macOS** and **Stream**.
+
+## Story of the game
+You are the homeowners, your house is currently being attacked and invaded by zombies. They are charging towards you! Your only defense is the arsenal of plants which are armed with an alien nursery-worth of zombie-zapping plants.
+For example, `peasshooters` and `cherry bombs`. You must think and plant your plants quicker and faster to combat with dozens of types of zombies dead in their respective tracks. Obstacles like a *setting sun*, *creeping fog* and a *swimming pool* add to the challenge, and with five game modes to dig into, the fun never dies!
 
 ## Game screens and flow
 
