@@ -30,6 +30,14 @@ For example, `peasshooters` and `cherry bombs`. You must think and plant your pl
 |[[/images/game_images/almanac_plants.jpg]]_Plants vs. Zombies Almanac Plants page_ [[/images/game_images/almanac_zombies.jpg]]_Plants vs. Zombies Almanac Zombies page_|Almanac is able to see all the plants and zombies, plus amusing “facts” and quotes|
 |[[/images/game_images/shop.jpg]]_Plants vs. Zombies Shop page_|The shop page is where Dave sells several plant upgrades, extra defences, and Zen Garden items.|
 
+## User Interface
+
+[[/images/game_images/gameplay_1.jpg]]
+
+_Plants vs. Zombies Gameplay page_
+
+During the gameplay, there are two things that the player needs to pay attention to. One is the bar on the bottom right which indicates how long until the final waves comes, and the other is the panel on the top of the screen. The _sun_ icon on the right indicates the currency/resources that the player has. The middle part consists of plants that the player has chosen to be used in the current round of the game to be planted. Each plant has a label under it representing the cost of placing the plant. And lastly, the shovel on the right is a tool that the player can use to remove plants.
+
 ## Gameplay
 
 During the startup of the game, the playing field which is the garden field of the player (houseowner) house is separated into 5 to 6 horizontal lanes and each zombie will move along the only lane which means they can't switch to other lanes. `But there are some exception, if the zombie has bitten a garlic, the garlic may cause the zombie to move to another lane`. To enable self-defence, player has to purchase plants which costs **sun**, sun can be collected without charges when it drops onto the garden field (slow process). It can also be retrieved by planting certain fungi or plants. Most plants do not have the ability to attack zombies which are not on the same lane as they are, instead, they can only defend against zombies in they lane they are planted.
