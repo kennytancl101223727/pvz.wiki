@@ -26,7 +26,7 @@ The video game can be supported on different platforms including **Microsoft Win
 |[[/images/game_images/almanac_plants.jpg]]_Plants vs. Zombies Almanac Plants page_ [[/images/game_images/almanac_zombies.jpg]]_Plants vs. Zombies Almanac Zombies page_|Almanac is able to see all the plants and zombies, plus amusing “facts” and quotes|
 |[[/images/game_images/shop.jpg]]_Plants vs. Zombies Shop page_|The shop page is where Dave sells several plant upgrades, extra defences, and Zen Garden items.|
 
-##Assets
+## Assets
 Plants:
 Peashooter.jpg
 Sunflower.jpg
