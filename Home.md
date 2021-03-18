@@ -17,50 +17,11 @@ The video game can be supported on different platforms including **Microsoft Win
 
 ## Game screens and flow
 
-[[/images/game_images/main_menu.jpg]]
-
-_Plants vs. Zombies Main Menu page_
-
-When the player starts the game, they are greeted with the main menu page.
-From there, they are able to navigate to other sections through this page.
-
-[[/images/game_images/gameplay_1.jpg]]
-
-_Plants vs. Zombies Gameplay page_
-
-This is where the game mainly played. Where the player must defend their
-house from the incoming waves of zombies by planting plants.
-
-[[/images/game_images/achievements.jpg]]
-
-_Plants vs. Zombies Achievements page_
-
-On the achievements page, the player is able to view all of the achievements
-that they have unlocked as well as those that they haven't.
-
-[[/images/game_images/zen_garden.jpg]]
-
-_Plants vs. Zombies Zen Garden page_
-
-The Zen Garden is a virtual garden where the player has their own will to 
-plant or to take care of whatever kind of plant he/she obtained from the gift 
-box or bought from Crazy Dave and feed the Tree of Wisdom to hear some 
-milestone tips and game tips
-
-[[/images/game_images/almanac_plants.jpg]]
-
-_Plants vs. Zombies Almanac Plants page_
-
-[[/images/game_images/almanac_zombies.jpg]]
-
-_Plants vs. Zombies Almanac Zombies page_
-
-Almanac is able to see all the plants and zombies, plus amusing “facts” 
-and quotes
-
-[[/images/game_images/shop.jpg]]
-
-_Plants vs. Zombies Shop page_
-
-The shop page is where Dave sells several plant upgrades, extra defences, 
-and Zen Garden items.
+| Page | Description |
+| :---: | :---: |
+|[[/images/game_images/main_menu.jpg]]_Plants vs. Zombies Main Menu page_|When the player starts the game, they are greeted with the main menu page.From there, they are able to navigate to other sections through this page.|
+|[[/images/game_images/gameplay_1.jpg]]_Plants vs. Zombies Gameplay page_|This is where the game mainly played. Where the player must defend their house from the incoming waves of zombies by planting plants.|
+|[[/images/game_images/achievements.jpg]]_Plants vs. Zombies Achievements page_|On the achievements page, the player is able to view all of the achievements that they have unlocked as well as those that they haven't.|
+|[[/images/game_images/zen_garden.jpg]]_Plants vs. Zombies Zen Garden page_|The Zen Garden is a virtual garden where the player has their own will to plant or to take care of whatever kind of plant he/she obtained from the gift box or bought from Crazy Dave and feed the Tree of Wisdom to hear some milestone tips and game tips|
+|[[/images/game_images/almanac_plants.jpg]]_Plants vs. Zombies Almanac Plants page_ [[/images/game_images/almanac_zombies.jpg]]_Plants vs. Zombies Almanac Zombies page_|Almanac is able to see all the plants and zombies, plus amusing “facts” and quotes|
+|[[/images/game_images/shop.jpg]]_Plants vs. Zombies Shop page_|The shop page is where Dave sells several plant upgrades, extra defences, and Zen Garden items.|
