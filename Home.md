@@ -28,29 +28,29 @@ The video game can be supported on different platforms including **Microsoft Win
 
 ## Assets
 Plants:
-Peashooter.jpg
-Sunflower.jpg
-Cherry Bomb.jpg
-Wall-nut.jpg
-Potato Mine.jpg
-Snow Pea.jpg
-Chomper.jpg
-Repeater.jpg
-Puff-shroom.jpg
-Sun-shroom.jpg
+* Peashooter.jpg
+* Sunflower.jpg
+* Cherry Bomb.jpg
+* Wall-nut.jpg
+* Potato Mine.jpg
+* Snow Pea.jpg
+* Chomper.jpg
+* Repeater.jpg
+* Puff-shroom.jpg
+* Sun-shroom.jpg
 
 Zombies:
-Zombie.jpg
-Flag Zombie.jpg
-Conehead Zombie.jpg
-Pole Vaulting Zombie.jpg
-Buckethead Zombie.jpg
-Newspaper Zombie.jpg
-Screen Door Zombie.jpg
-Football Zombie.jpg
-Dancing Zombie.jpg
-Backup Dancer.jpg
+* Zombie.jpg
+* Flag Zombie.jpg
+* Conehead Zombie.jpg
+* Pole Vaulting Zombie.jpg
+* Buckethead Zombie.jpg
+* Newspaper Zombie.jpg
+* Screen Door Zombie.jpg
+* Football Zombie.jpg
+* Dancing Zombie.jpg
+* Backup Dancer.jpg
 
 Audio:
-Plants vs Zombies Main Menu Soundtrack.ogg
-Buttonclick.ogg
+* Plants vs Zombies Main Menu Soundtrack.ogg
+* Buttonclick.ogg
