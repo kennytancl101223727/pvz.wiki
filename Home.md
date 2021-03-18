@@ -25,3 +25,32 @@ The video game can be supported on different platforms including **Microsoft Win
 |[[/images/game_images/zen_garden.jpg]]_Plants vs. Zombies Zen Garden page_|The Zen Garden is a virtual garden where the player has their own will to plant or to take care of whatever kind of plant he/she obtained from the gift box or bought from Crazy Dave and feed the Tree of Wisdom to hear some milestone tips and game tips|
 |[[/images/game_images/almanac_plants.jpg]]_Plants vs. Zombies Almanac Plants page_ [[/images/game_images/almanac_zombies.jpg]]_Plants vs. Zombies Almanac Zombies page_|Almanac is able to see all the plants and zombies, plus amusing “facts” and quotes|
 |[[/images/game_images/shop.jpg]]_Plants vs. Zombies Shop page_|The shop page is where Dave sells several plant upgrades, extra defences, and Zen Garden items.|
+
+##Assets
+Plants:
+Peashooter.jpg
+Sunflower.jpg
+Cherry Bomb.jpg
+Wall-nut.jpg
+Potato Mine.jpg
+Snow Pea.jpg
+Chomper.jpg
+Repeater.jpg
+Puff-shroom.jpg
+Sun-shroom.jpg
+
+Zombies:
+Zombie.jpg
+Flag Zombie.jpg
+Conehead Zombie.jpg
+Pole Vaulting Zombie.jpg
+Buckethead Zombie.jpg
+Newspaper Zombie.jpg
+Screen Door Zombie.jpg
+Football Zombie.jpg
+Dancing Zombie.jpg
+Backup Dancer.jpg
+
+Audio:
+Plants vs Zombies Main Menu Soundtrack.ogg
+Buttonclick.ogg
