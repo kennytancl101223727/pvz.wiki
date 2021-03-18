@@ -1,11 +1,12 @@
-# Welcome to the Plant VS Zombies wiki!
+# Welcome to Plant VS Zombies wiki!
 
-| Photo | Name | Age |
-| :---: | :---: |  :---: |
-|[[/images/profile/Kenny_photo.jpg \| height = 200px]] | KENNY TAN | 19 |
-|[[/images/profile/Adrian_photo.jpg \| height = 200px]] | ADRIAN SIM  | 19 |
-|[[/images/profile/Felix_photo.jpg \| height = 200px]] | LAI YEE FUNG | 19 |
-|[[/images/profile/Tao_photo.jpg \| height = 200px]] | LOH NGIK TAO  | 19 |
+## Team profile
+| No. | Photo | Name | Age | Favourite Programming Language | Favourite Sports | Favourite Emoji | 
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1. |[[/images/profile/Kenny_photo.jpg \| height = 200px]] | KENNY TAN | 19 | C# | Jogging | :sunglasses: | 
+| 2. |[[/images/profile/Adrian_photo.jpg \| height = 200px]] | ADRIAN SIM  | 19 | Python | Badminton | :satisfied:
+| 3. |[[/images/profile/Felix_photo.jpg \| height = 200px]] | LAI YEE FUNG | 19 | C# | Football | :grin:
+| 4. |[[/images/profile/Tao_photo.jpg \| height = 200px]] | LOH NGIK TAO  | 19 | C# | Basketball | :stuck_out_tongue_closed_eyes:
 
 ## Overview of Plant vs Zombies
 Plants vs. Zombies (also known as PvZ) is a tower defense video game created and originally published by a compnay named PopCap Games. 
@@ -20,6 +21,14 @@ You are the homeowners, your house is currently being attacked and invaded by zo
 For example, `peasshooters` and `cherry bombs`. You must think and plant your plants quicker and faster to combat with dozens of types of zombies dead in their respective tracks. Obstacles like a *setting sun*, *creeping fog* and a *swimming pool* add to the challenge, and with five game modes to dig into, the fun never dies!
 
 ## Game screens and flow
+
+<kbd>
+    [[/images/flow/Screen_Flow.jpg ]]
+</kbd>
+
+<p align="center">
+<em>Game Screen Flow</em>
+</p>
 
 | Page | Description |
 | :---: | :---: |
