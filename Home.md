@@ -1,12 +1,17 @@
+<p align="center">
+[[/images/logo.jpg| width = 500px]]
+</p>
+
 # Welcome to Plant VS Zombies wiki!
+
 
 ## Team profile
 | No. | Photo | Name | Age | Favourite Programming Language | Favourite Sports | Favourite Emoji | 
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 1. |[[/images/profile/Kenny_photo.jpg \| height = 200px]] | KENNY TAN | 19 | C# | Jogging | :sunglasses: | 
-| 2. |[[/images/profile/Adrian_photo.jpg \| height = 200px]] | ADRIAN SIM  | 19 | Python | Badminton | :satisfied:
-| 3. |[[/images/profile/Felix_photo.jpg \| height = 200px]] | LAI YEE FUNG | 19 | C# | Football | :grin:
-| 4. |[[/images/profile/Tao_photo.jpg \| height = 200px]] | LOH NGIK TAO  | 19 | C# | Basketball | :stuck_out_tongue_closed_eyes:
+| 2. |[[/images/profile/Adrian_photo.jpg \| height = 200px]] | ADRIAN SIM  | 19 | Python | Badminton | :satisfied: | 
+| 3. |[[/images/profile/Felix_photo.jpg \| height = 200px]] | LAI YEE FUNG | 19 | C# | Football | :grin: | 
+| 4. |[[/images/profile/Tao_photo.jpg \| height = 200px]] | LOH NGIK TAO  | 19 | C# | Basketball | :stuck_out_tongue_closed_eyes: | 
 
 ## Overview of Plant vs Zombies
 Plants vs. Zombies (also known as PvZ) is a tower defense video game created and originally published by a compnay named PopCap Games. 
@@ -22,14 +27,6 @@ For example, `peasshooters` and `cherry bombs`. You must think and plant your pl
 
 ## Game screens and flow
 
-<kbd>
-    [[/images/flow/Screen_Flow.jpg ]]
-</kbd>
-
-<p align="center">
-<em>Game Screen Flow</em>
-</p>
-
 | Page | Description |
 | :---: | :---: |
 |[[/images/game_images/main_menu.jpg]]_Plants vs. Zombies Main Menu page_|When the player starts the game, they are greeted with the main menu page.From there, they are able to navigate to other sections through this page.|
@@ -38,6 +35,16 @@ For example, `peasshooters` and `cherry bombs`. You must think and plant your pl
 |[[/images/game_images/zen_garden.jpg]]_Plants vs. Zombies Zen Garden page_|The Zen Garden is a virtual garden where the player has their own will to plant or to take care of whatever kind of plant he/she obtained from the gift box or bought from Crazy Dave and feed the Tree of Wisdom to hear some milestone tips and game tips|
 |[[/images/game_images/almanac_plants.jpg]]_Plants vs. Zombies Almanac Plants page_ [[/images/game_images/almanac_zombies.jpg]]_Plants vs. Zombies Almanac Zombies page_|Almanac is able to see all the plants and zombies, plus amusing “facts” and quotes|
 |[[/images/game_images/shop.jpg]]_Plants vs. Zombies Shop page_|The shop page is where Dave sells several plant upgrades, extra defences, and Zen Garden items.|
+
+<kbd>
+    [[/images/Game_Screen_Flow.jpg]]
+</kbd>
+
+<p align="center">
+<em>Game Screen Flow</em>
+</p>
+
+> Image above shows the screens that will appear when the user click the buttons on each page. This shows user friendliness so that user can have better experience while using the program and easy for them to use.
 
 ## User Interface
 
