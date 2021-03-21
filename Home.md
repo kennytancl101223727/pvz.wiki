@@ -2,6 +2,7 @@
 
 <h1 align="center">Welcome to Plant VS Zombies wiki!</h1>
 
+Links to section
 | [Team profile](#teamProfile) | [Overview](#overview) | [Story](#story) | [Game screens and flow](#gameFlow) | [User Interface](#userInterface) | [Gameplay](#gameplay) | [Asset](#asset) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 
