@@ -1,4 +1,4 @@
-<p align="center">[[images/logo.jpg]]</p>
+<p id="top" align="center">[[images/logo.jpg]]</p>
 
 <h1 align="center">Welcome to Plant VS Zombies wiki!</h1>
 
@@ -103,3 +103,5 @@ Player will progress in different levels and layouts. The difficulty level of th
 
 * Plants vs Zombies Main Menu Soundtrack.ogg
 * Buttonclick.ogg
+
+[Back to Top](#top)
