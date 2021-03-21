@@ -1,4 +1,6 @@
-# Welcome to Plant VS Zombies wiki!
+<p align="center">[[images/logo.jpg]]</p>
+
+<h1 align="center">Welcome to Plant VS Zombies wiki!</h1>
 
 | [Team profile](#teamProfile) | [Overview](#overview) | [Story](#story) | [Game screens and flow](#gameFlow) | [User Interface](#userInterface) | [Gameplay](#gameplay) | [Asset](#asset) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -7,10 +9,10 @@
 
 | No. | Photo | Name | Age | Favourite Programming Language | Favourite Sports | Favourite Emoji | 
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1. |[[/images/profile/Kenny_photo.jpg \| height = 200px]] | KENNY TAN | 19 | C# | Jogging | :sunglasses: | 
-| 2. |[[/images/profile/Adrian_photo.jpg \| height = 200px]] | ADRIAN SIM  | 19 | Python | Badminton | :satisfied:
-| 3. |[[/images/profile/Felix_photo.jpg \| height = 200px]] | LAI YEE FUNG | 19 | C# | Football | :grin:
-| 4. |[[/images/profile/Tao_photo.jpg \| height = 200px]] | LOH NGIK TAO  | 19 | C# | Basketball | :stuck_out_tongue_closed_eyes:
+| 1. |[[/images/profile/Kenny_photo.jpg \| height = 150px]] | KENNY TAN | 19 | C# | Jogging | :sunglasses: | 
+| 2. |[[/images/profile/Adrian_photo.jpg \| height = 150px]] | ADRIAN SIM  | 19 | Python | Badminton | :satisfied:
+| 3. |[[/images/profile/Felix_photo.jpg \| height = 150px]] | LAI YEE FUNG | 19 | C# | Football | :grin:
+| 4. |[[/images/profile/Tao_photo.jpg \| height = 150px]] | LOH NGIK TAO  | 19 | C# | Basketball | :stuck_out_tongue_closed_eyes:
 
 <h2><a id="overview">Overview of Plant vs Zombies</a></h2>
 Plants vs. Zombies (also known as PvZ) is a tower defense video game created and originally published by a compnay named PopCap Games. 
