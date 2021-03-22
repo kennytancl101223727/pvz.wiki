@@ -25,6 +25,7 @@ The video game can be supported in different platforms including **Microsoft Win
 
 <h2><a id="story">Story of the game</a></h2>
 You are the homeowners, your house is currently being attacked and invaded by zombies. They are charging towards you! Your only defense is the arsenal of plants which are armed with an alien nursery-worth of zombie-zapping plants.
+
 For example, `peasshooters` and `cherry bombs`. You must think and plant your plants quicker and faster to combat with dozens of types of zombies dead in their respective tracks. Obstacles like a *setting sun*, *creeping fog* and a *swimming pool* add to the challenge, and with five game modes to dig into, the fun never dies!
 
 <h2><a id="gameFlow">Game screens and flow</a></h2>
