@@ -1,4 +1,4 @@
-<p id="top" align="center">[[images/logo.jpg]]</p>
+<p id="top" align="center">[[images/logo.jpg| height = 300px]]</p>
 
 <h1 align="center">Welcome to Plant VS Zombies wiki!</h1>
 
